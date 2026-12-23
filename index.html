@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KRISH CAFE | Good Food, Good Mood | Valsad</title>
+  <meta name="description" content="Explore the delicious menu, food photography and kitchen experience at KRISH CAFE (KRISHNA FOODS), Valsad. Discover our pizzas, burgers, snacks, sandwiches, beverages and more.">
+  <meta property="og:title" content="KRISH CAFE | Good Food, Good Mood">
+  <meta property="og:description" content="Premium cafe experience in Valsad.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/logo/krish-cafe-logo.png">
+  <link rel="icon" href="assets/logo/krish-cafe-logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="KRISH CAFE home">
+        <img src="assets/logo/krish-cafe-logo.png" alt="KRISH CAFE official logo">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a class="active" href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#menu">Our Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact Us</a>
+      </div>
+      <a class="nav-cta" href="#menu">Explore Menu</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-orb hero-orb-one"></div>
+      <div class="hero-orb hero-orb-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">KRISHNA FOODS</span>
+          <h1 id="hero-title">KRISH CAFE</h1>
+          <p class="tagline">Good Food, Good Mood...</p>
+          <p class="hero-intro">Freshly prepared favourites, warm cafe moments and flavours made for every craving.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#menu">Explore Our Menu</a>
+            <a class="button button-outline" id="hero-directions" href="#" target="_blank" rel="noopener noreferrer">View Location</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Featured cafe food">
+          <div class="hero-ring"></div>
+          <img src="assets/menu/burgers/VEG BURGER.webp" alt="Vegetarian burger at KRISH CAFE" width="900" height="900">
+          <div class="floating-note"><strong>Fresh</strong><span>Served with care</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-images">
+          <img class="about-main" src="assets/menu/pizza/TANDOORI PANEER PIZZA.webp" alt="Tandoori paneer pizza" loading="lazy" width="900" height="900">
+          <img class="about-small" src="assets/menu/beverages/Coffee (60ml).webp" alt="Fresh coffee" loading="lazy" width="900" height="900">
+        </div>
+        <div class="about-copy">
+          <span class="eyebrow">About Us</span>
+          <h2 id="about-title">A Cafe for Every Good Moment</h2>
+          <p>KRISH CAFE brings together comforting snacks, satisfying burgers, pizzas, sandwiches and refreshing beverages in a warm, welcoming setting.</p>
+          <p>Our experience is built around fresh preparation, thoughtful presentation and friendly customer service. Visit us at Dharampur Road in Valsad for a relaxed food and beverage break.</p>
+          <div class="about-details">
+            <div><strong>11:00 AM</strong><span>Open daily</span></div>
+            <div><strong>10:30 PM</strong><span>Closing time</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Our Menu</span>
+            <h2 id="menu-title">Made Fresh. Served Happy.</h2>
+          </div>
+          <p>All prices are inclusive of GST.</p>
+        </div>
+        <div class="menu-filters" id="menu-filters" aria-label="Menu category filters"></div>
+        <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+        <div class="menu-notice">
+          <p><strong>Preparation:</strong> Please allow 20 minutes.</p>
+          <p><strong>Important:</strong> Order once placed cannot be cancelled. Only available stock items will be served.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="burger-feature section" aria-labelledby="burger-feature-title">
+      <div class="container burger-feature-grid">
+        <div class="burger-animation" aria-label="Animated vegetarian burger presentation">
+          <video class="burger-video" autoplay muted loop playsinline preload="auto" controls poster="assets/menu/burgers/VEG BURGER.webp">
+            <source src="assets/burger-animation/burger-stack.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div>
+          <span class="eyebrow">Burger Stack</span>
+          <h2 id="burger-feature-title">Layered for a Better Bite</h2>
+          <p>Explore our Veg Burger and Veg Cheese Burger, prepared to order and served fresh.</p>
+          <a class="button button-primary" href="#menu" data-filter-link="Burgers">View Burgers</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section section" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-heading centered">
+          <div>
+            <span class="eyebrow">BEHIND THE TASTE</span>
+            <h2 id="gallery-title">The Cafe Experience</h2>
+            <p>Discover the passion, preparation and experience behind every delicious bite.</p>
+          </div>
+        </div>
+        <div class="video-grid" id="video-grid"></div>
+      </div>
+    </section>
+
+    <section class="reviews section" id="reviews" aria-labelledby="reviews-title">
+      <div class="container review-grid">
+        <div class="review-copy">
+          <span class="eyebrow">YOUR FEEDBACK MATTERS</span>
+          <h2 id="reviews-title">Google Reviews</h2>
+          <p>Had a great experience at KRISH CAFE? Share your experience and help us serve you better.</p>
+          <div class="review-actions">
+            <a class="button button-primary google-link" href="#" target="_blank" rel="noopener noreferrer">Read Google Reviews</a>
+            <a class="button button-outline-dark google-link" href="#" target="_blank" rel="noopener noreferrer">Write a Review</a>
+          </div>
+        </div>
+        <div class="qr-card">
+          <h3>SCAN &amp; REVIEW US</h3>
+          <p>Scan this QR code to visit KRISH CAFE on Google and share your experience.</p>
+          <div id="review-qrcode" aria-label="QR code for KRISH CAFE Google reviews"></div>
+          <div class="qr-actions">
+            <a class="button button-primary google-link" href="#" target="_blank" rel="noopener noreferrer">Write a Google Review</a>
+            <button class="button button-outline-dark" id="download-qr" type="button">Download Review QR</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-heading centered">
+          <div><span class="eyebrow">Contact Us</span><h2 id="contact-title">Visit KRISH CAFE</h2></div>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>KRISH CAFE (KRISHNA FOODS)</h3>
+            <address>Next Hotel Krishna,<br>Dharampur Road,<br>Atak Pardi, Valsad,<br>Gujarat – 396002, India.</address>
+            <p><strong>Opening Hours</strong><br>Daily: 11:00 AM – 10:30 PM</p>
+            <p><strong>Phone</strong><br><a href="tel:+919274511159">+91 92745 11159</a></p>
+            <div class="contact-actions">
+              <a class="button button-primary" href="tel:+919274511159">Call Now</a>
+              <a class="button button-outline-dark" id="whatsapp-link" href="#" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
+              <a class="button button-outline-dark" id="directions-link" href="#" target="_blank" rel="noopener noreferrer">Get Directions</a>
+            </div>
+            <a class="reservation-link" id="reserve-link" href="#" target="_blank" rel="noopener noreferrer">Reserve a Table</a>
+          </div>
+          <a class="map-card" id="map-card" href="#" target="_blank" rel="noopener noreferrer" aria-label="Open KRISH CAFE location in Google Maps">
+            <div class="map-grid"></div>
+            <div class="map-pin"><span></span></div>
+            <div class="map-label">KRISH CAFE</div>
+            <span class="map-open">Open in Google Maps</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo/krish-cafe-logo.png" alt="KRISH CAFE logo">
+        <p>Good Food, Good Mood...</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a><a href="#about">About Us</a><a href="#menu">Our Menu</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact Us</a>
+      </div>
+      <div>
+        <h3>Menu Categories</h3>
+        <a href="#menu" data-footer-filter="Snacks">Snacks</a><a href="#menu" data-footer-filter="Pizza">Pizza</a><a href="#menu" data-footer-filter="Burgers">Burgers</a><a href="#menu" data-footer-filter="Quick Bites">Quick Bites</a><a href="#menu" data-footer-filter="Sandwiches">Sandwiches</a><a href="#menu" data-footer-filter="Beverages">Beverages</a><a href="#menu" data-footer-filter="Garlic Breads">Garlic Breads</a><a href="#menu" data-footer-filter="Cold Coffee & Shakes">Cold Coffee &amp; Shakes</a>
+      </div>
+      <div>
+        <h3>Find Us</h3>
+        <p>Next Hotel Krishna,<br>Dharampur Road,<br>Atak Pardi, Valsad 396002</p>
+        <p><a href="tel:+919274511159">+91 92745 11159</a></p>
+        <p>Daily: 11:00 AM – 10:30 PM</p>
+        <a class="google-link" href="#" target="_blank" rel="noopener noreferrer">Google Reviews</a>
+      </div>
+    </div>
+    <div class="footer-bottom container">© 2026 KRISH CAFE. All Rights Reserved.</div>
+  </footer>
+
+  <script src="assets/qr/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
